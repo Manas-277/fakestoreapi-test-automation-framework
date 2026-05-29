@@ -1,0 +1,13 @@
+{
+  "type": "object",
+  "top_level_keys": [
+    "date",
+    "id",
+    "products",
+    "userId"
+  ],
+  "products_item_keys": [
+    "productId",
+    "quantity"
+  ]
+}
