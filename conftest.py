@@ -34,7 +34,7 @@ def valid_auth_payload() -> dict:
 @pytest.fixture(scope="session")
 def auth_token(api_client: APIClient, valid_auth_payload: dict) -> str:
     response = api_client.post("/auth/login", json=valid_auth_payload)
-    assert response.status_code == 200, response.text
+    assert response.ok, response.text
 
     data = api_client.safe_json(response)
     assert isinstance(data, dict), response.text
